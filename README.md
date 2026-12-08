@@ -42,3 +42,6 @@ The initial goal data is in `assets/goals.js`. It preserves the supplied prototy
 In the repository's **Settings → Pages**, select **Deploy from a branch**, select `main` and `/ (root)`, then save. Once deployed, the public site is expected at https://edtechevans.github.io/schoolimprovement/. All assets use relative paths, so the project can also be hosted under another subdirectory.
 
 Clone or download the source using GitHub's **Code** menu.
+
+## UI refresh (v3)
+Each division opens on an overview. Accordion navigation remembers expanded sections; selected schoolwide goals precede Learning Frameworks & Crosswalks. View is the default; Edit enables changes. Review journey shows one checkpoint; desktop review editing uses a side drawer. Quantitative results are saved per checkpoint as review.metricResults, indexed to goal.metrics. Direct hash links point to goals and checkpoints; local changes are not shared by links. Original data and storage keys remain unchanged.
